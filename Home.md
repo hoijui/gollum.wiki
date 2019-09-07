@@ -8,6 +8,7 @@
 1. [Gollum diagram reference](#diagrams)
 1. [Integrating mathematics](#mathematics)
 1. [Authentication](#authentication)
+1. [Test Media](Test-media)
 
 # PAGE TITLES
 
