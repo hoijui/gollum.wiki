@@ -287,6 +287,7 @@ You can replace the `blue-modern` style with any other supported style. Open the
 ## PlantUML diagrams
 
 If you install and configure your own [PlantUML server](https://github.com/gollum/gollum/wiki/Custom-PlantUML-Server), Gollum can render PlantUML diagrams from source on a page. Courtesy of [PlantUML](http://plantuml.sourceforge.net/). For example:
+
 ```
 @startuml
 Alice -> Bob: Authentication Request
@@ -295,6 +296,14 @@ Alice -> Bob: Another authentication Request
 Alice <-- Bob: another authentication Response
 @enduml
 ```
+
+@startuml
+Alice -> Bob: Authentication Request
+Bob --> Alice: Authentication Response
+Alice -> Bob: Another authentication Request
+Alice <-- Bob: another authentication Response
+@enduml
+
 
 You can embed any of the diagram types supported by PlantUML: sequence diagrams, case diagrams, class diagrams, activity diagrams, component diagrams, object diagrams and even wireframe diagrams.
 
